@@ -13,7 +13,79 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 29 Oct 2026 06:10:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:47:55 +0000</lastBuildDate>
+    <item>
+      <title>When to use A2A for agent integration</title>
+      <link>https://aaif.io/blog/when-to-use-a2a-for-agent-integration</link>
+      <description>A practical framework for choosing between internal interfaces, custom APIs, and A2A, with architectural scenarios and examples of interoperability between independent agent systems.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/when-to-use-a2a-for-agent-integration</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From a direct MCP client to goose</title>
+      <link>https://aaif.io/blog/from-a-direct-mcp-client-to-goose</link>
+      <description>Ten GPU MCP test cases reveal how goose handles tool calls, distinguishing model decisions, runtime permissions, server responses, and the boundaries each component actually enforces.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/from-a-direct-mcp-client-to-goose</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP Events: teaching agents to react</title>
+      <link>https://aaif.io/blog/mcp-events-teaching-agents-to-react</link>
+      <description>MCP Events enables agents to react to external events. Peter Alexander explains the design decisions behind subscriptions, delivery modes, and event recovery.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/mcp-events-teaching-agents-to-react</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Project Vend, ten simulated years later</title>
+      <link>https://aaif.io/blog/project-vend-ten-simulated-years-later</link>
+      <description>Five AI models run a simulated vending business, alone and with an assistant, revealing how delegation, evaluation duration, and API costs affect agent performance.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/project-vend-ten-simulated-years-later</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thanksgiving dinner needs an AGENTS.md</title>
+      <link>https://aaif.io/blog/thanksgiving-dinner-needs-an-agents-md</link>
+      <description>An AGENTS.md example for keeping track of who’s coming to Thanksgiving and what still needs oven time.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/thanksgiving-dinner-needs-an-agents-md</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Where code mode belongs in the MCP stack</title>
+      <link>https://aaif.io/blog/where-code-mode-belongs-in-the-mcp-stack</link>
+      <description>As code mode moves into agent harnesses, this article examines where it fits in the MCP stack and when gateway-level execution still makes sense.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/where-code-mode-belongs-in-the-mcp-stack</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exit 0 is not success: monitoring a fleet of long-running agents</title>
+      <link>https://aaif.io/blog/exit-0-is-not-success-monitoring-a-fleet-of-long-running-agents</link>
+      <description>How one team monitors hundreds of scheduled jobs using a shared run journal, outcome tracking and human-reviewed repairs, with lessons from six real failure cases.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/exit-0-is-not-success-monitoring-a-fleet-of-long-running-agents</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why does MCP use OAuth instead of API keys?</title>
+      <link>https://aaif.io/blog/why-does-mcp-use-oauth-instead-of-api-keys</link>
+      <description>OAuth can feel excessive for MCP servers. Nate Barbettini explains why the standard supports general-purpose clients and when custom deployments can choose other approaches.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/why-does-mcp-use-oauth-instead-of-api-keys</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Designing secure authorization across A2A and MCP</title>
+      <link>https://aaif.io/blog/designing-secure-authorization-across-a2a-and-mcp</link>
+      <description>Examining authorization risks in systems combining A2A and MCP, with practical OAuth safeguards, token-handling recommendations, and worked examples of secure cross-domain communication.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/designing-secure-authorization-across-a2a-and-mcp</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
       <link>https://aaif.io/blog/what-open-responses-changes-for-ai-developers</link>
