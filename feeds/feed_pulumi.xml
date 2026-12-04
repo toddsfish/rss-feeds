@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:29:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:50:43 +0000</lastBuildDate>
+    <item>
+      <title>New Pulumi infrastructure posture report</title>
+      <link>https://www.pulumi.com/blog/infrastructure-posture-report</link>
+      <description>The infrastructure posture report checks every stack against Pulumi's recommended governance and security controls each month and shows where your risks are.</description>
+      <guid isPermaLink="false">https://www.pulumi.com/blog/infrastructure-posture-report</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How FIPS led to leaner container images for everyone</title>
       <link>https://www.pulumi.com/blog/fips-images-ga</link>
-      <description>Four Pulumi FIPS images are generally available. See how we cut console vulnerability findings and changed how we scan images and ship agent fixes.</description>
+      <description>How FIPS led to leaner container images for everyone</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/fips-images-ga</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -33,7 +40,7 @@
     <item>
       <title>Bring your own model to Pulumi Agents</title>
       <link>https://www.pulumi.com/blog/bring-your-own-model-to-pulumi-agents</link>
-      <description>Bring your own model to Pulumi Agents</description>
+      <description>Use models from your organization's provider account with Pulumi Agents, and choose a provider for each agent in TypeScript or the Pulumi Cloud console.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/bring-your-own-model-to-pulumi-agents</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -99,13 +106,6 @@
       <description>Policy groups can now add stacks and cloud accounts by tag, so new infrastructure gets the right policy coverage automatically as it's created.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/assign-policy-groups-by-tags</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pulumi ESC now issues OIDC tokens for any service</title>
-      <link>https://www.pulumi.com/blog/esc-oidc-tokens-for-any-service</link>
-      <description>Pulumi ESC now signs short-lived OIDC tokens for any audience you set, with a stable subject you can pin in each service's trust policy.</description>
-      <guid isPermaLink="false">https://www.pulumi.com/blog/esc-oidc-tokens-for-any-service</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
