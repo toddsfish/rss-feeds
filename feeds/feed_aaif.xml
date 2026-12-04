@@ -13,7 +13,15 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:47:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:19:36 +0000</lastBuildDate>
+    <item>
+      <title>Guardrails before agents: How NetApp Instaclustr built a secure MCP front door to its data layer</title>
+      <link>https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</link>
+      <description>NetApp Instaclustr uses agentgateway to secure MCP access to its data services, with authentication, authorization, rate limiting, and audit logging.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>When to use A2A for agent integration</title>
       <link>https://aaif.io/blog/when-to-use-a2a-for-agent-integration</link>
@@ -77,14 +85,6 @@
       <guid isPermaLink="false">https://aaif.io/blog/why-does-mcp-use-oauth-instead-of-api-keys</guid>
       <category>Blog</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Designing secure authorization across A2A and MCP</title>
-      <link>https://aaif.io/blog/designing-secure-authorization-across-a2a-and-mcp</link>
-      <description>Examining authorization risks in systems combining A2A and MCP, with practical OAuth safeguards, token-handling recommendations, and worked examples of secure cross-domain communication.</description>
-      <guid isPermaLink="false">https://aaif.io/blog/designing-secure-authorization-across-a2a-and-mcp</guid>
-      <category>Blog</category>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
