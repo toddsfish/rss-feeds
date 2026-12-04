@@ -8,46 +8,46 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 00:46:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:29:36 +0000</lastBuildDate>
     <item>
       <title>How FIPS led to leaner container images for everyone</title>
       <link>https://www.pulumi.com/blog/fips-images-ga</link>
-      <description>How FIPS led to leaner container images for everyone</description>
+      <description>Four Pulumi FIPS images are generally available. See how we cut console vulnerability findings and changed how we scan images and ship agent fixes.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/fips-images-ga</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Trigger Pulumi Agents from Infrastructure Events</title>
       <link>https://www.pulumi.com/blog/trigger-pulumi-agents-from-infrastructure-events</link>
-      <description>Define a Pulumi Agent and a failed stack update trigger in TypeScript to investigate deployment failures and report findings in Slack.</description>
+      <description>Trigger Pulumi Agents from Infrastructure Events</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/trigger-pulumi-agents-from-infrastructure-events</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Least privilege by default: what's new in Pulumi Cloud RBAC</title>
       <link>https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default</link>
-      <description>Pulumi Cloud adds built-in roles, sharing of a single stack, service principals for automation, and a restricted mode that new organizations start in.</description>
+      <description>Least privilege by default: what's new in Pulumi Cloud RBAC</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Bring your own model to Pulumi Agents</title>
       <link>https://www.pulumi.com/blog/bring-your-own-model-to-pulumi-agents</link>
-      <description>Use models from your organization's provider account with Pulumi Agents, and choose a provider for each agent in TypeScript or the Pulumi Cloud console.</description>
+      <description>Bring your own model to Pulumi Agents</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/bring-your-own-model-to-pulumi-agents</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Pulumi Delivery: your release pipeline as code</title>
       <link>https://www.pulumi.com/blog/introducing-pulumi-delivery</link>
-      <description>Introducing Pulumi Delivery: your release pipeline as code</description>
+      <description>Pulumi Delivery is in public preview. Write release pipelines in TypeScript, Python, Go, C#, Java, YAML, or HCL, with approval gates and AI risk review.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/introducing-pulumi-delivery</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Pulumi Agents</title>
       <link>https://www.pulumi.com/blog/introducing-pulumi-agents</link>
-      <description>Introducing Pulumi Agents</description>
+      <description>Introducing Pulumi Agents: AI agents you can create and customize to carry out infrastructure tasks and ongoing responsibilities for your team.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/introducing-pulumi-agents</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
