@@ -13,7 +13,15 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:19:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:42:32 +0000</lastBuildDate>
+    <item>
+      <title>Six months in the AAIF: agentgateway's community takes off</title>
+      <link>https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</link>
+      <description>Six months after joining AAIF, agentgateway has doubled monthly contributor participation, expanded its community beyond Solo.io, and reached 100 million container image pulls in 2026.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Guardrails before agents: How NetApp Instaclustr built a secure MCP front door to its data layer</title>
       <link>https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</link>
@@ -77,14 +85,6 @@
       <guid isPermaLink="false">https://aaif.io/blog/exit-0-is-not-success-monitoring-a-fleet-of-long-running-agents</guid>
       <category>Blog</category>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why does MCP use OAuth instead of API keys?</title>
-      <link>https://aaif.io/blog/why-does-mcp-use-oauth-instead-of-api-keys</link>
-      <description>OAuth can feel excessive for MCP servers. Nate Barbettini explains why the standard supports general-purpose clients and when custom deployments can choose other approaches.</description>
-      <guid isPermaLink="false">https://aaif.io/blog/why-does-mcp-use-oauth-instead-of-api-keys</guid>
-      <category>Blog</category>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
