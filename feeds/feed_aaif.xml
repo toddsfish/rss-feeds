@@ -13,7 +13,15 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:42:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:30:44 +0000</lastBuildDate>
+    <item>
+      <title>AAIF turns one: the people building the internet of agents</title>
+      <link>https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents</link>
+      <description>To mark our first anniversary, we would like to tell you about the people who did the work and celebrate their contributions.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Six months in the AAIF: agentgateway's community takes off</title>
       <link>https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</link>
@@ -75,14 +83,6 @@
       <link>https://aaif.io/blog/where-code-mode-belongs-in-the-mcp-stack</link>
       <description>As code mode moves into agent harnesses, this article examines where it fits in the MCP stack and when gateway-level execution still makes sense.</description>
       <guid isPermaLink="false">https://aaif.io/blog/where-code-mode-belongs-in-the-mcp-stack</guid>
-      <category>Blog</category>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Exit 0 is not success: monitoring a fleet of long-running agents</title>
-      <link>https://aaif.io/blog/exit-0-is-not-success-monitoring-a-fleet-of-long-running-agents</link>
-      <description>How one team monitors hundreds of scheduled jobs using a shared run journal, outcome tracking and human-reviewed repairs, with lessons from six real failure cases.</description>
-      <guid isPermaLink="false">https://aaif.io/blog/exit-0-is-not-success-monitoring-a-fleet-of-long-running-agents</guid>
       <category>Blog</category>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
