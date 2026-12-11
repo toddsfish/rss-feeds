@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:06:49 +0000</lastBuildDate>
+    <item>
+      <title>Pulumi statement on post-quantum cryptography guidance</title>
+      <link>https://www.pulumi.com/blog/pulumi-statement-on-post-quantum-cryptography-guidance</link>
+      <description>How Pulumi supports post-quantum cryptography across Pulumi Cloud, IaC, ESC, and self-hosted Pulumi Cloud, following the NSA's December 2026 guidance.</description>
+      <guid isPermaLink="false">https://www.pulumi.com/blog/pulumi-statement-on-post-quantum-cryptography-guidance</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What the HashiCorp CI incident means for Pulumi users</title>
       <link>https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi</link>
-      <description>HashiCorp's HCSEC-2026-64 doesn't affect Pulumi providers. If you use Any Terraform Provider or Pulumi HCL, pin to known-good versions.</description>
+      <description>What the HashiCorp CI incident means for Pulumi users</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -33,7 +40,7 @@
     <item>
       <title>Trigger Pulumi Agents from Infrastructure Events</title>
       <link>https://www.pulumi.com/blog/trigger-pulumi-agents-from-infrastructure-events</link>
-      <description>Trigger Pulumi Agents from Infrastructure Events</description>
+      <description>Define a Pulumi Agent and a failed stack update trigger in TypeScript to investigate deployment failures and report findings in Slack.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/trigger-pulumi-agents-from-infrastructure-events</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -92,13 +99,6 @@
       <description>The new `pulumi env approval` commands let you review, approve, and apply Pulumi ESC change requests from the CLI.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/esc-change-requests-cli</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI infrastructure on tap with the Pulumi AICR provider</title>
-      <link>https://www.pulumi.com/blog/self-hosted-ai-infrastructure-pulumi-aicr</link>
-      <description>The Pulumi NVIDIA AI Cluster Runtime (AICR) provider deploys pre-validated GPU training and inference clusters across clouds in a few lines of Python.</description>
-      <guid isPermaLink="false">https://www.pulumi.com/blog/self-hosted-ai-infrastructure-pulumi-aicr</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Running Pulumi Neo in a Docker Sandbox: workshop recap</title>
