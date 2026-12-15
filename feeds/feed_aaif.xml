@@ -13,7 +13,79 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:06:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:27:19 +0000</lastBuildDate>
+    <item>
+      <title>Beyond task success: evaluating agent behavior with OpenEnv</title>
+      <link>https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</link>
+      <description>Daniel Oh demonstrates how to use OpenEnv to evaluate agent behavior, distinguishing successful task completion from adherence to business rules, approval requirements, and execution limits.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From AGENTS.md to shared context and MCP in AgenticOS</title>
+      <link>https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</link>
+      <description>How AGENTS.md generation evolved into shared context files and MCP connections in AgenticOS, with practical lessons on managing agent knowledge, permissions, testing, and reliability.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How goose and Tracetoon turn agent traces into reviewable pull requests</title>
+      <link>https://aaif.io/blog/how-goose-and-tracetoon-turn-agent-traces-into-reviewable-pull-requests</link>
+      <description>Turn a goose session into a pull request with evidence and a comic, and see how an embedded evidence graph can reduce drafting costs.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/how-goose-and-tracetoon-turn-agent-traces-into-reviewable-pull-requests</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AAIF turns one: the people building the internet of agents</title>
+      <link>https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents</link>
+      <description>To mark our first anniversary, we would like to tell you about the people who did the work and celebrate their contributions.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Six months in the AAIF: agentgateway's community takes off</title>
+      <link>https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</link>
+      <description>Six months after joining AAIF, agentgateway has doubled monthly contributor participation, expanded its community beyond Solo.io, and reached 100 million container image pulls in 2026.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Guardrails before agents: How NetApp Instaclustr built a secure MCP front door to its data layer</title>
+      <link>https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</link>
+      <description>NetApp Instaclustr uses agentgateway to secure MCP access to its data services, with authentication, authorization, rate limiting, and audit logging.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>When to use A2A for agent integration</title>
+      <link>https://aaif.io/blog/when-to-use-a2a-for-agent-integration</link>
+      <description>A practical framework for choosing between internal interfaces, custom APIs, and A2A, with architectural scenarios and examples of interoperability between independent agent systems.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/when-to-use-a2a-for-agent-integration</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From a direct MCP client to goose</title>
+      <link>https://aaif.io/blog/from-a-direct-mcp-client-to-goose</link>
+      <description>Ten GPU MCP test cases reveal how goose handles tool calls, distinguishing model decisions, runtime permissions, server responses, and the boundaries each component actually enforces.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/from-a-direct-mcp-client-to-goose</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP Events: teaching agents to react</title>
+      <link>https://aaif.io/blog/mcp-events-teaching-agents-to-react</link>
+      <description>MCP Events enables agents to react to external events. Peter Alexander explains the design decisions behind subscriptions, delivery modes, and event recovery.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/mcp-events-teaching-agents-to-react</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
       <link>https://aaif.io/blog/what-open-responses-changes-for-ai-developers</link>
