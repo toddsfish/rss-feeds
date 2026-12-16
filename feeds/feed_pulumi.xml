@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:11:33 +0000</lastBuildDate>
+    <item>
+      <title>Pulumi + Entire: Infrastructure workflows for humans and agents</title>
+      <link>https://www.pulumi.com/blog/entire</link>
+      <description>Pulumi now integrates with Entire: preview infrastructure on every trail, gate merges on Pulumi checks, and run Pulumi Delivery pipelines from Entire repos.</description>
+      <guid isPermaLink="false">https://www.pulumi.com/blog/entire</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Deploy AWS Lambda Web Functions with Pulumi AWSx</title>
       <link>https://www.pulumi.com/blog/deploy-aws-lambda-web-functions-with-pulumi-awsx</link>
-      <description>Deploy Node.js web apps to AWS Lambda Web Functions with Pulumi AWSx using WebFunction and WebFunctionEndpoint for HTTPS, canary routing, and multi-Region.</description>
+      <description>Deploy AWS Lambda Web Functions with Pulumi AWSx</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/deploy-aws-lambda-web-functions-with-pulumi-awsx</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -33,7 +40,7 @@
     <item>
       <title>What the HashiCorp CI incident means for Pulumi users</title>
       <link>https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi</link>
-      <description>What the HashiCorp CI incident means for Pulumi users</description>
+      <description>HashiCorp's HCSEC-2026-64 doesn't affect Pulumi providers. If you use Any Terraform Provider or Pulumi HCL, pin to known-good versions.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -99,13 +106,6 @@
       <description>Make policies mandatory without blocking teams. Policy exceptions exempt specific resources with a reason, optional approval and expiry, and a record.</description>
       <guid isPermaLink="false">https://www.pulumi.com/blog/policy-exceptions</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pulumi at KubeCon NA 2026: attendee guide</title>
-      <link>https://www.pulumi.com/blog/pulumi-at-kubecon-na-2026</link>
-      <description>Where to find Pulumi at KubeCon NA 2026 in Salt Lake City: booth 200, talks from our team, Platform Engineering Day, and KubeNight Out.</description>
-      <guid isPermaLink="false">https://www.pulumi.com/blog/pulumi-at-kubecon-na-2026</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
