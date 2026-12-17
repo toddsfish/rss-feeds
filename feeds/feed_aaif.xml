@@ -13,7 +13,23 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:39:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:25:23 +0000</lastBuildDate>
+    <item>
+      <title>OpenEnv v1.0: Your agentic data factory toolkit</title>
+      <link>https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0</link>
+      <description>OpenEnv 1.0.0 introduces environment validation, task discovery, and model rollouts for reinforcement learning. Validate RL environments before grading agents with openenv validate.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the Open Intelligence Kit</title>
+      <link>https://aaif.io/blog/introducing-the-open-intelligence-kit</link>
+      <description>oi-kit gives developers reusable components (model integrations, tools, context management, and agent runtime) to build custom agents without reinventing provider quirks.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/introducing-the-open-intelligence-kit</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Agent Skills as a bridge we can ship while agent standards mature</title>
       <link>https://aaif.io/blog/agent-skills-as-a-bridge-we-can-ship-while-agent-standards-mature</link>
@@ -69,22 +85,6 @@
       <guid isPermaLink="false">https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</guid>
       <category>Blog</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Guardrails before agents: How NetApp Instaclustr built a secure MCP front door to its data layer</title>
-      <link>https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</link>
-      <description>NetApp Instaclustr uses agentgateway to secure MCP access to its data services, with authentication, authorization, rate limiting, and audit logging.</description>
-      <guid isPermaLink="false">https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp</guid>
-      <category>Blog</category>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>When to use A2A for agent integration</title>
-      <link>https://aaif.io/blog/when-to-use-a2a-for-agent-integration</link>
-      <description>A practical framework for choosing between internal interfaces, custom APIs, and A2A, with architectural scenarios and examples of interoperability between independent agent systems.</description>
-      <guid isPermaLink="false">https://aaif.io/blog/when-to-use-a2a-for-agent-integration</guid>
-      <category>Blog</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
