@@ -13,7 +13,79 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:53:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:12:48 +0000</lastBuildDate>
+    <item>
+      <title>OpenEnv v1.0: Your agentic data factory toolkit</title>
+      <link>https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0</link>
+      <description>OpenEnv 1.0.0 introduces environment validation, task discovery, and model rollouts for reinforcement learning. Validate RL environments before grading agents with openenv validate.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the Open Intelligence Kit</title>
+      <link>https://aaif.io/blog/introducing-the-open-intelligence-kit</link>
+      <description>oi-kit gives developers reusable components (model integrations, tools, context management, and agent runtime) to build custom agents without reinventing provider quirks.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/introducing-the-open-intelligence-kit</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent Skills as a bridge we can ship while agent standards mature</title>
+      <link>https://aaif.io/blog/agent-skills-as-a-bridge-we-can-ship-while-agent-standards-mature</link>
+      <description>Agent Skills help agents combine protocols and follow organizational procedures while standards mature, providing portable guidance without replacing existing security and authorization controls.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/agent-skills-as-a-bridge-we-can-ship-while-agent-standards-mature</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenSandbox's Breakout Year</title>
+      <link>https://aaif.io/blog/opensandbox-s-breakout-year</link>
+      <description>What our first Sandbox project tells us about giving emerging open source projects a neutral home.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/opensandbox-s-breakout-year</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beyond task success: evaluating agent behavior with OpenEnv</title>
+      <link>https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</link>
+      <description>Daniel Oh demonstrates how to use OpenEnv to evaluate agent behavior, distinguishing successful task completion from adherence to business rules, approval requirements, and execution limits.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From AGENTS.md to shared context and MCP in AgenticOS</title>
+      <link>https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</link>
+      <description>How AGENTS.md generation evolved into shared context files and MCP connections in AgenticOS, with practical lessons on managing agent knowledge, permissions, testing, and reliability.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How goose and Tracetoon turn agent traces into reviewable pull requests</title>
+      <link>https://aaif.io/blog/how-goose-and-tracetoon-turn-agent-traces-into-reviewable-pull-requests</link>
+      <description>Turn a goose session into a pull request with evidence and a comic, and see how an embedded evidence graph can reduce drafting costs.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/how-goose-and-tracetoon-turn-agent-traces-into-reviewable-pull-requests</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AAIF turns one: the people building the internet of agents</title>
+      <link>https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents</link>
+      <description>To mark our first anniversary, we would like to tell you about the people who did the work and celebrate their contributions.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Six months in the AAIF: agentgateway's community takes off</title>
+      <link>https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</link>
+      <description>Six months after joining AAIF, agentgateway has doubled monthly contributor participation, expanded its community beyond Solo.io, and reached 100 million container image pulls in 2026.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
       <link>https://aaif.io/blog/what-open-responses-changes-for-ai-developers</link>
