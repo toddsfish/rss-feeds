@@ -13,7 +13,79 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:22:42 +0000</lastBuildDate>
+    <item>
+      <title>Evaluating ANS and the Trust Index against NIST's ten agent identity tenets</title>
+      <link>https://aaif.io/blog/evaluating-ans-and-the-trust-index-against-nist-s-ten-agent-identity-tenets</link>
+      <description>An assessment of ANS and the Trust Index against NIST's ten agent identity tenets, highlighting what the specifications cover and where additional controls are needed.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/evaluating-ans-and-the-trust-index-against-nist-s-ten-agent-identity-tenets</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>James Ward stopped writing code. He’s still the bottleneck.</title>
+      <link>https://aaif.io/blog/james-ward-stopped-writing-code-he-s-still-the-bottleneck</link>
+      <description>In 2026, Ward taught a coding agent to build software his way, then put it to work maintaining his side projects. Ask him what happens when the developer at the next desk does the same thing.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/james-ward-stopped-writing-code-he-s-still-the-bottleneck</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How I Reduced Token Usage by 96% With MCP Code Mode</title>
+      <link>https://aaif.io/blog/reduce-token-usage-with-mcp-code-mode</link>
+      <description>I tested MCP Code Mode with a shopping agent and cut token usage by 96%. Here's how it worked, how reliable it was, and where you can try it.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/reduce-token-usage-with-mcp-code-mode</guid>
+      <category>Blog</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenEnv v1.0: Your agentic data factory toolkit</title>
+      <link>https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0</link>
+      <description>OpenEnv 1.0.0 introduces environment validation, task discovery, and model rollouts for reinforcement learning. Validate RL environments before grading agents with openenv validate.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the Open Intelligence Kit</title>
+      <link>https://aaif.io/blog/introducing-the-open-intelligence-kit</link>
+      <description>oi-kit gives developers reusable components (model integrations, tools, context management, and agent runtime) to build custom agents without reinventing provider quirks.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/introducing-the-open-intelligence-kit</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent Skills as a bridge we can ship while agent standards mature</title>
+      <link>https://aaif.io/blog/agent-skills-as-a-bridge-we-can-ship-while-agent-standards-mature</link>
+      <description>Agent Skills help agents combine protocols and follow organizational procedures while standards mature, providing portable guidance without replacing existing security and authorization controls.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/agent-skills-as-a-bridge-we-can-ship-while-agent-standards-mature</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenSandbox's Breakout Year</title>
+      <link>https://aaif.io/blog/opensandbox-s-breakout-year</link>
+      <description>What our first Sandbox project tells us about giving emerging open source projects a neutral home.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/opensandbox-s-breakout-year</guid>
+      <category>Blog</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beyond task success: evaluating agent behavior with OpenEnv</title>
+      <link>https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</link>
+      <description>Daniel Oh demonstrates how to use OpenEnv to evaluate agent behavior, distinguishing successful task completion from adherence to business rules, approval requirements, and execution limits.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From AGENTS.md to shared context and MCP in AgenticOS</title>
+      <link>https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</link>
+      <description>How AGENTS.md generation evolved into shared context files and MCP connections in AgenticOS, with practical lessons on managing agent knowledge, permissions, testing, and reliability.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
       <link>https://aaif.io/blog/what-open-responses-changes-for-ai-developers</link>
