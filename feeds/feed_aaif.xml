@@ -13,7 +13,15 @@
       <link>https://aaif.io/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:42:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:00:04 +0000</lastBuildDate>
+    <item>
+      <title>Agentic Resource Discovery explained through Gotham</title>
+      <link>https://aaif.io/blog/ard-explained-through-gotham</link>
+      <description>Learn how Agentic Resource Discovery (ARD) works through a Gotham-themed scenario where the Batcomputer discovers MCP servers, skills, and agents to assess a water main break.</description>
+      <guid isPermaLink="false">https://aaif.io/blog/ard-explained-through-gotham</guid>
+      <category>Blog</category>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Evaluating ANS and the Trust Index against NIST's ten agent identity tenets</title>
       <link>https://aaif.io/blog/evaluating-ans-and-the-trust-index-against-nist-s-ten-agent-identity-tenets</link>
@@ -77,14 +85,6 @@
       <guid isPermaLink="false">https://aaif.io/blog/beyond-task-success-evaluating-agent-behavior-with-openenv</guid>
       <category>Blog</category>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>From AGENTS.md to shared context and MCP in AgenticOS</title>
-      <link>https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</link>
-      <description>How AGENTS.md generation evolved into shared context files and MCP connections in AgenticOS, with practical lessons on managing agent knowledge, permissions, testing, and reliability.</description>
-      <guid isPermaLink="false">https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos</guid>
-      <category>Blog</category>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>What Open Responses changes for AI developers</title>
